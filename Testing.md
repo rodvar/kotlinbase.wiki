@@ -29,3 +29,22 @@ class MyTest {
 ## How do I write an Instrumentation (UI) Test?
 
 [Android Instrumentation Testing](https://developer.android.com/training/testing/unit-testing/instrumented-unit-tests.html) is here to help us build test that require the app to be launched and therefore, a device (emulator or physical) to run on.
+
+You could either use the Android Studio provided "Record Test" functionality to start with, but as you'll see it's great for a kickstart but not to actually do the full testing with it cause:
+
+ - it adds a lot of boilerplate (several assortments to get the right view)
+ - it's in java 
+
+But once you've got an idea using espresso, or you've generated some tests to see how the code looks like, you actually need just to:
+
+1. Extend the provided base class: ` class MainMenuUITest : BaseInstrumentedTest `
+2. Inject your dependencies, e.g.:
+
+```
+    @Inject
+    lateinit var loginUseCase: LoginUseCase
+```
+
+***` IMPORTANT: You need to declare your test in the AppTestComponent like this 
+fun inject(test: MainMenuUITest) `***
+3. Do your ` @Test `s ! :)
