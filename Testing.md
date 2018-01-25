@@ -47,4 +47,5 @@ But once you've got an idea using espresso, or you've generated some tests to se
 
 ***` IMPORTANT: You need to declare your test in the AppTestComponent like this 
 fun inject(test: MainMenuUITest) `***
+
 3. Do your ` @Test `s ! :)
