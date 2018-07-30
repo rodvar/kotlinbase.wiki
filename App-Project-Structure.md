@@ -1,4 +1,9 @@
-![Project Structure](https://github.com/rodvar/kotlinbase/wiki/img/project_structure.png)
+/
+|-/base
+|-/business
+|-/data
+|-/di
+|-/feature
 
 Both apps, the app itself and the testing app relies on pretty much the same project structure. Let's take a look at it.
 
