@@ -2,7 +2,7 @@
 
 A three layers schema is used, pursuing the goal of leaving the UI as dumb as possible, separating cocerns and building a maintainable structure. Observe the layers dependencies goes ALWAYS inwards:
 
-![Basic Architecture Image](https://fernandocejas.com/assets/migrated/clean_architecture1.png)
+![Basic Architecture Image](https://fernandocejas.com/assets/images/clean_architecture_clean_way_01.png)
  
  - __UI__: User interface, objects in this layer provide the views presented to the user, no login at all, delegate everything to presenters
  - __Presenters__: are responsible for what is shown and how it is shown. Coordinates flow, subscribes to events from interested Use Cases
