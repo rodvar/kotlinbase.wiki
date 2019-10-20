@@ -11,7 +11,7 @@ A three layers schema is used, pursuing the goal of leaving the UI as dumb as po
  
 Now let's bundle this objects into layers and get a deeper explanation: Presentation (UI + Presenters), Business and Data.
  
-![Architecture Inner Interaction Image](https://fernandocejas.com/assets/migrated/clean_architecture_evolution.png)
+![Architecture Inner Interaction Image](https://fernandocejas.com/assets/images/clean_architecture_evolution_02.png)
  
 ### Presentation Layer
 
